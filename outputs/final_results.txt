@@ -1,0 +1,6 @@
+Dataset: Augmented spectrogram (~1000 samples)
+
+ResNet Accuracy: 96.88%
+MobileNet Accuracy: 98.96%
+
+Best model: MobileNet
